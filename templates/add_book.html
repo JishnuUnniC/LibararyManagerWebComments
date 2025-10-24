@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Add a New Book</h2>
+<!-- Simple form for adding a new book -->
+<form method="POST" action="{{ url_for('add_book') }}">
+  <label>Title:</label>
+  <input type="text" name="title" required>
+  <label>Author:</label>
+  <input type="text" name="author" required>
+  <input type="submit" value="Add Book">
+</form>
+{% endblock %}

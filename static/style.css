@@ -1,0 +1,13 @@
+/* Simple styling for Library Web App */
+body { font-family: Arial, sans-serif; background: #f4f4f4; margin:0; padding:0; }
+header { background:#333; color:white; padding:12px; text-align:center; }
+nav a { color:white; margin:0 8px; text-decoration:none; }
+main { max-width:900px; margin:20px auto; background:white; padding:16px; border-radius:6px; box-shadow:0 0 6px #ccc; }
+table { width:100%; border-collapse:collapse; margin-top:12px; }
+th, td { border:1px solid #ddd; padding:8px; text-align:left; }
+form { display:flex; flex-direction:column; gap:8px; }
+input[type=text] { padding:8px; border:1px solid #ccc; border-radius:4px; }
+input[type=submit] { padding:8px 12px; background:#333; color:white; border:none; border-radius:4px; cursor:pointer; }
+.flash { background:#e7ffe7; border:1px solid #0a0; padding:8px; margin-bottom:10px; }
+footer { text-align:center; padding:10px; background:#333; color:white; margin-top:20px; }
+label { font-weight:bold; }
